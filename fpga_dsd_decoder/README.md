@@ -47,6 +47,10 @@ python3 fpga_dsd_decoder/scripts/analyze_pcm.py fpga_dsd_decoder/sim_build/pcm_o
 3. DoP 模式：`INPUT_MODE=1`，PCM 字间需有足够 `dsd_clk` 周期串出 16 bit。
 4. 与 ES9038Pro：本模块可作协议/监测路径；片内 DSD 解码仍由 ESS 完成。
 
+## 板级适配：XC7A35T_MINI V1.0
+
+见 [`boards/xc7a35t_mini/`](boards/xc7a35t_mini/)：J19 50 MHz 时钟、KEY2/KEY3、D2–D7、J29 DSD/I2S 管脚约束，以及 Vivado 工程脚本。按住 KEY3 可跑片内演示音。
+
 ## 目录
 
 ```text
@@ -54,5 +58,6 @@ fpga_dsd_decoder/
   rtl/           可综合 RTL
   tb/            仿真激励
   scripts/       sim.sh / analyze_pcm.py
+  boards/xc7a35t_mini/   Artix-7 Mini 板级顶层 + XDC + Vivado
   README.md
 ```

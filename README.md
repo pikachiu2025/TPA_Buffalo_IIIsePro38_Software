@@ -16,4 +16,6 @@ The software is free for DIY and private use. If you use this software and make 
 
 ## FPGA DSD decoder
 
-See [`fpga_dsd_decoder/`](fpga_dsd_decoder/) for a synthesizable Verilog DSD→PCM decoder (CIC decimation, optional DoP unpack, I2S out). Useful as an FPGA frontend / monitor path alongside the Buffalo III SE Pro 38 control software.
+See [`fpga_dsd_decoder/`](fpga_dsd_decoder/) for a synthesizable Verilog DSD→PCM decoder (CIC decimation, optional DoP unpack, I2S out).
+
+Board port for **XC7A35T_MINI V1.0** (Artix-7 FGG484): [`fpga_dsd_decoder/boards/xc7a35t_mini/`](fpga_dsd_decoder/boards/xc7a35t_mini/) — Vivado TCL, XDC, J29 DSD/I2S pinout, KEY3 demo tone.

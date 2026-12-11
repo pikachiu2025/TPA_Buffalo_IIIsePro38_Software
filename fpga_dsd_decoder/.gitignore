@@ -1,4 +1,6 @@
 sim_build/
+**/sim_build/
 *.vcd
 *.vvp
 pcm_out.csv
+boards/xc7a35t_mini/vivado/dsd_decoder_mini/
