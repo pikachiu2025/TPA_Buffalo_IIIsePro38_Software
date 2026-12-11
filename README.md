@@ -12,4 +12,8 @@ The File ES9028_38.h configuration file is 1:1 TPA firmware file.
 
 This software lets you control volume and change inputs, all other setting are read from switches on Buffalo III board (exatly the way TPA is doing it). There are classes prepared for EEPROM, interfaces (remote + touch) and graphics. Those can be replaced with user own classes, so anyone can change, extand or replace the classes of user interface, display, eeprom, or even dac...
 
-The software is free for DIY and private use. If you use this software and make a progress please publish the results. 
+The software is free for DIY and private use. If you use this software and make a progress please publish the results.
+
+## FPGA DSD decoder
+
+See [`fpga_dsd_decoder/`](fpga_dsd_decoder/) for a synthesizable Verilog DSD→PCM decoder (CIC decimation, optional DoP unpack, I2S out). Useful as an FPGA frontend / monitor path alongside the Buffalo III SE Pro 38 control software.

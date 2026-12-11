@@ -1,0 +1,4 @@
+sim_build/
+*.vcd
+*.vvp
+pcm_out.csv
